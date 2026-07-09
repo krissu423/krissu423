@@ -1,6 +1,7 @@
 # Hi, I'm Kristjan 👋
 
-Junior full-stack / front-end developer focused on React, TypeScript, Node.js, UI/UX, and interactive web apps.
+Junior full-stack / front-end developer focused on React, TypeScript, Node.js, UI/UX, SEO and interactive web apps.
+I also have experience working with different Content Management Systems, like Odoo, Wordpress and Shopify.
 
 ## Featured Projects
 
