@@ -10,7 +10,7 @@ I also have experience working with different Content Management Systems, like O
 - Boxes & Dots — browser game with minimax AI
 - Ionic Travel App — Ionic/Angular mobile travel journal
 
-## Finished projects
+## Finished projects that aren't displayed on Github
 
 - www.moxa.ee - React frontend / Supabase backend website for Moxa networking devices
 - www.webnord.ee - React + Node app to advertise my web development services
